@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Global Insurance" id="984B3D7F-70FE-5E65-C74C-F9B5678175B6" version="3.5">
+<createdBy>Jehanzaib Ahmed</createdBy>
+<createdTime>2023-11-12 20:45:07 UTC</createdTime>
+<ownerDesignName>Global Insurance</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>984B3D7F-70FE-5E65-C74C-F9B5678175B6</designId>
+</OSDM_Design>
